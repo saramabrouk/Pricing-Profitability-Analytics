@@ -1,0 +1,101 @@
+Product_ID,Product_Name,Category,Product_Family,Target_Margin_Pct
+CAP-0001,Molded Tantalum Capacitor - Model 001,Tantalum,Molded Tantalum Capacitor,0.3707
+CAP-0002,Metallized Film Capacitor - Model 002,Film,Metallized Film Capacitor,0.309
+CAP-0003,Metallized Film Capacitor - Model 003,Film,Metallized Film Capacitor,0.2374
+CAP-0004,SMD Aluminum Capacitor - Model 004,Aluminum Electrolytic,SMD Aluminum Capacitor,0.2116
+CAP-0005,Radial Aluminum Capacitor - Model 005,Aluminum Electrolytic,Radial Aluminum Capacitor,0.2623
+CAP-0006,SMD Aluminum Capacitor - Model 006,Aluminum Electrolytic,SMD Aluminum Capacitor,0.2095
+CAP-0007,General Purpose Ceramic Capacitor - Model 007,Ceramic,General Purpose Ceramic Capacitor,0.323
+CAP-0008,Molded Tantalum Capacitor - Model 008,Tantalum,Molded Tantalum Capacitor,0.3561
+CAP-0009,Safety Ceramic Capacitor - Model 009,Ceramic,Safety Ceramic Capacitor,0.262
+CAP-0010,Safety Ceramic Capacitor - Model 010,Ceramic,Safety Ceramic Capacitor,0.3261
+CAP-0011,High Voltage Ceramic Capacitor - Model 011,Ceramic,High Voltage Ceramic Capacitor,0.2736
+CAP-0012,Snap-In Aluminum Capacitor - Model 012,Aluminum Electrolytic,Snap-In Aluminum Capacitor,0.2523
+CAP-0013,Polyester Film Capacitor - Model 013,Film,Polyester Film Capacitor,0.2325
+CAP-0014,Conductive Polymer Aluminum Capacitor - Model 014,Aluminum Electrolytic,Conductive Polymer Aluminum Capacitor,0.2202
+CAP-0015,Tantalum Chip Capacitor - Model 015,Tantalum,Tantalum Chip Capacitor,0.3314
+CAP-0016,Automotive Ceramic Capacitor - Model 016,Ceramic,Automotive Ceramic Capacitor,0.3408
+CAP-0017,Automotive Tantalum Capacitor - Model 017,Tantalum,Automotive Tantalum Capacitor,0.354
+CAP-0018,Automotive Tantalum Capacitor - Model 018,Tantalum,Automotive Tantalum Capacitor,0.3229
+CAP-0019,Safety Ceramic Capacitor - Model 019,Ceramic,Safety Ceramic Capacitor,0.3195
+CAP-0020,Screw Terminal Aluminum Capacitor - Model 020,Aluminum Electrolytic,Screw Terminal Aluminum Capacitor,0.293
+CAP-0021,Safety Film Capacitor - Model 021,Film,Safety Film Capacitor,0.2596
+CAP-0022,Automotive Tantalum Capacitor - Model 022,Tantalum,Automotive Tantalum Capacitor,0.3871
+CAP-0023,Screw Terminal Aluminum Capacitor - Model 023,Aluminum Electrolytic,Screw Terminal Aluminum Capacitor,0.2218
+CAP-0024,Screw Terminal Aluminum Capacitor - Model 024,Aluminum Electrolytic,Screw Terminal Aluminum Capacitor,0.2893
+CAP-0025,Metallized Film Capacitor - Model 025,Film,Metallized Film Capacitor,0.2624
+CAP-0026,Automotive Ceramic Capacitor - Model 026,Ceramic,Automotive Ceramic Capacitor,0.2856
+CAP-0027,Radial Aluminum Capacitor - Model 027,Aluminum Electrolytic,Radial Aluminum Capacitor,0.2272
+CAP-0028,Molded Tantalum Capacitor - Model 028,Tantalum,Molded Tantalum Capacitor,0.3427
+CAP-0029,Automotive Ceramic Capacitor - Model 029,Ceramic,Automotive Ceramic Capacitor,0.2853
+CAP-0030,Metallized Film Capacitor - Model 030,Film,Metallized Film Capacitor,0.2307
+CAP-0031,Safety Ceramic Capacitor - Model 031,Ceramic,Safety Ceramic Capacitor,0.2917
+CAP-0032,Conductive Polymer Aluminum Capacitor - Model 032,Aluminum Electrolytic,Conductive Polymer Aluminum Capacitor,0.2692
+CAP-0033,Polymer Tantalum Capacitor - Model 033,Tantalum,Polymer Tantalum Capacitor,0.3338
+CAP-0034,Snap-In Aluminum Capacitor - Model 034,Aluminum Electrolytic,Snap-In Aluminum Capacitor,0.2323
+CAP-0035,Tantalum Chip Capacitor - Model 035,Tantalum,Tantalum Chip Capacitor,0.3404
+CAP-0036,Multilayer Ceramic Capacitor - Model 036,Ceramic,Multilayer Ceramic Capacitor,0.2754
+CAP-0037,Power Film Capacitor - Model 037,Film,Power Film Capacitor,0.2552
+CAP-0038,Polyester Film Capacitor - Model 038,Film,Polyester Film Capacitor,0.3012
+CAP-0039,Conductive Polymer Aluminum Capacitor - Model 039,Aluminum Electrolytic,Conductive Polymer Aluminum Capacitor,0.2285
+CAP-0040,Multilayer Ceramic Capacitor - Model 040,Ceramic,Multilayer Ceramic Capacitor,0.2767
+CAP-0041,SMD Aluminum Capacitor - Model 041,Aluminum Electrolytic,SMD Aluminum Capacitor,0.2503
+CAP-0042,Conductive Polymer Aluminum Capacitor - Model 042,Aluminum Electrolytic,Conductive Polymer Aluminum Capacitor,0.2345
+CAP-0043,Multilayer Ceramic Capacitor - Model 043,Ceramic,Multilayer Ceramic Capacitor,0.274
+CAP-0044,Polymer Tantalum Capacitor - Model 044,Tantalum,Polymer Tantalum Capacitor,0.3531
+CAP-0045,SMD Aluminum Capacitor - Model 045,Aluminum Electrolytic,SMD Aluminum Capacitor,0.2986
+CAP-0046,Automotive Ceramic Capacitor - Model 046,Ceramic,Automotive Ceramic Capacitor,0.2581
+CAP-0047,Molded Tantalum Capacitor - Model 047,Tantalum,Molded Tantalum Capacitor,0.3242
+CAP-0048,Conductive Polymer Aluminum Capacitor - Model 048,Aluminum Electrolytic,Conductive Polymer Aluminum Capacitor,0.2632
+CAP-0049,Metallized Film Capacitor - Model 049,Film,Metallized Film Capacitor,0.3116
+CAP-0050,Multilayer Ceramic Capacitor - Model 050,Ceramic,Multilayer Ceramic Capacitor,0.2651
+CAP-0051,Safety Ceramic Capacitor - Model 051,Ceramic,Safety Ceramic Capacitor,0.2687
+CAP-0052,General Purpose Ceramic Capacitor - Model 052,Ceramic,General Purpose Ceramic Capacitor,0.3358
+CAP-0053,Automotive Ceramic Capacitor - Model 053,Ceramic,Automotive Ceramic Capacitor,0.3178
+CAP-0054,Snap-In Aluminum Capacitor - Model 054,Aluminum Electrolytic,Snap-In Aluminum Capacitor,0.2711
+CAP-0055,Safety Ceramic Capacitor - Model 055,Ceramic,Safety Ceramic Capacitor,0.2849
+CAP-0056,High Reliability Tantalum Capacitor - Model 056,Tantalum,High Reliability Tantalum Capacitor,0.3941
+CAP-0057,High Voltage Ceramic Capacitor - Model 057,Ceramic,High Voltage Ceramic Capacitor,0.3338
+CAP-0058,Metallized Film Capacitor - Model 058,Film,Metallized Film Capacitor,0.2641
+CAP-0059,Radial Aluminum Capacitor - Model 059,Aluminum Electrolytic,Radial Aluminum Capacitor,0.2209
+CAP-0060,Polymer Tantalum Capacitor - Model 060,Tantalum,Polymer Tantalum Capacitor,0.3258
+CAP-0061,Power Film Capacitor - Model 061,Film,Power Film Capacitor,0.2475
+CAP-0062,Tantalum Chip Capacitor - Model 062,Tantalum,Tantalum Chip Capacitor,0.3517
+CAP-0063,Polypropylene Film Capacitor - Model 063,Film,Polypropylene Film Capacitor,0.2542
+CAP-0064,Screw Terminal Aluminum Capacitor - Model 064,Aluminum Electrolytic,Screw Terminal Aluminum Capacitor,0.2558
+CAP-0065,Metallized Film Capacitor - Model 065,Film,Metallized Film Capacitor,0.2489
+CAP-0066,Polypropylene Film Capacitor - Model 066,Film,Polypropylene Film Capacitor,0.2649
+CAP-0067,Snap-In Aluminum Capacitor - Model 067,Aluminum Electrolytic,Snap-In Aluminum Capacitor,0.2856
+CAP-0068,Polypropylene Film Capacitor - Model 068,Film,Polypropylene Film Capacitor,0.2942
+CAP-0069,Metallized Film Capacitor - Model 069,Film,Metallized Film Capacitor,0.3236
+CAP-0070,High Reliability Tantalum Capacitor - Model 070,Tantalum,High Reliability Tantalum Capacitor,0.3899
+CAP-0071,High Reliability Tantalum Capacitor - Model 071,Tantalum,High Reliability Tantalum Capacitor,0.3581
+CAP-0072,Radial Aluminum Capacitor - Model 072,Aluminum Electrolytic,Radial Aluminum Capacitor,0.2664
+CAP-0073,Safety Film Capacitor - Model 073,Film,Safety Film Capacitor,0.2584
+CAP-0074,SMD Aluminum Capacitor - Model 074,Aluminum Electrolytic,SMD Aluminum Capacitor,0.2486
+CAP-0075,Molded Tantalum Capacitor - Model 075,Tantalum,Molded Tantalum Capacitor,0.3652
+CAP-0076,Polypropylene Film Capacitor - Model 076,Film,Polypropylene Film Capacitor,0.2476
+CAP-0077,High Reliability Tantalum Capacitor - Model 077,Tantalum,High Reliability Tantalum Capacitor,0.3237
+CAP-0078,Conductive Polymer Aluminum Capacitor - Model 078,Aluminum Electrolytic,Conductive Polymer Aluminum Capacitor,0.2179
+CAP-0079,Molded Tantalum Capacitor - Model 079,Tantalum,Molded Tantalum Capacitor,0.3658
+CAP-0080,Polypropylene Film Capacitor - Model 080,Film,Polypropylene Film Capacitor,0.2843
+CAP-0081,Metallized Film Capacitor - Model 081,Film,Metallized Film Capacitor,0.2668
+CAP-0082,Automotive Tantalum Capacitor - Model 082,Tantalum,Automotive Tantalum Capacitor,0.3487
+CAP-0083,Snap-In Aluminum Capacitor - Model 083,Aluminum Electrolytic,Snap-In Aluminum Capacitor,0.2434
+CAP-0084,Conductive Polymer Aluminum Capacitor - Model 084,Aluminum Electrolytic,Conductive Polymer Aluminum Capacitor,0.2503
+CAP-0085,Automotive Ceramic Capacitor - Model 085,Ceramic,Automotive Ceramic Capacitor,0.3169
+CAP-0086,Polypropylene Film Capacitor - Model 086,Film,Polypropylene Film Capacitor,0.2495
+CAP-0087,General Purpose Ceramic Capacitor - Model 087,Ceramic,General Purpose Ceramic Capacitor,0.2999
+CAP-0088,Automotive Ceramic Capacitor - Model 088,Ceramic,Automotive Ceramic Capacitor,0.2524
+CAP-0089,Multilayer Ceramic Capacitor - Model 089,Ceramic,Multilayer Ceramic Capacitor,0.2544
+CAP-0090,High Reliability Tantalum Capacitor - Model 090,Tantalum,High Reliability Tantalum Capacitor,0.394
+CAP-0091,Automotive Tantalum Capacitor - Model 091,Tantalum,Automotive Tantalum Capacitor,0.328
+CAP-0092,Metallized Film Capacitor - Model 092,Film,Metallized Film Capacitor,0.3048
+CAP-0093,Automotive Tantalum Capacitor - Model 093,Tantalum,Automotive Tantalum Capacitor,0.3928
+CAP-0094,Tantalum Chip Capacitor - Model 094,Tantalum,Tantalum Chip Capacitor,0.3553
+CAP-0095,Safety Ceramic Capacitor - Model 095,Ceramic,Safety Ceramic Capacitor,0.348
+CAP-0096,Power Film Capacitor - Model 096,Film,Power Film Capacitor,0.2594
+CAP-0097,Safety Film Capacitor - Model 097,Film,Safety Film Capacitor,0.2491
+CAP-0098,Multilayer Ceramic Capacitor - Model 098,Ceramic,Multilayer Ceramic Capacitor,0.2817
+CAP-0099,Polymer Tantalum Capacitor - Model 099,Tantalum,Polymer Tantalum Capacitor,0.3557
+CAP-0100,Polyester Film Capacitor - Model 100,Film,Polyester Film Capacitor,0.323

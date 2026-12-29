@@ -1,0 +1,151 @@
+Customer_ID,Customer_Name,Country,Segment,Credit_Terms
+CUST-0001,Customer Company 001,Poland,Distributor,60
+CUST-0002,Customer Company 002,Netherlands,Distributor,60
+CUST-0003,Customer Company 003,Austria,OEM,30
+CUST-0004,Customer Company 004,Poland,Manufacturer,60
+CUST-0005,Customer Company 005,Netherlands,Distributor,30
+CUST-0006,Customer Company 006,Austria,OEM,60
+CUST-0007,Customer Company 007,Germany,OEM,30
+CUST-0008,Customer Company 008,Austria,Distributor,90
+CUST-0009,Customer Company 009,Italy,Manufacturer,90
+CUST-0010,Customer Company 010,France,Distributor,90
+CUST-0011,Customer Company 011,Germany,Distributor,60
+CUST-0012,Customer Company 012,Netherlands,Distributor,45
+CUST-0013,Customer Company 013,Netherlands,Manufacturer,45
+CUST-0014,Customer Company 014,Portugal,Distributor,45
+CUST-0015,Customer Company 015,Netherlands,Manufacturer,30
+CUST-0016,Customer Company 016,Portugal,OEM,90
+CUST-0017,Customer Company 017,Spain,Manufacturer,45
+CUST-0018,Customer Company 018,Italy,Manufacturer,60
+CUST-0019,Customer Company 019,Belgium,Distributor,90
+CUST-0020,Customer Company 020,Germany,Manufacturer,45
+CUST-0021,Customer Company 021,France,OEM,60
+CUST-0022,Customer Company 022,France,Manufacturer,60
+CUST-0023,Customer Company 023,Austria,Distributor,30
+CUST-0024,Customer Company 024,Belgium,Manufacturer,90
+CUST-0025,Customer Company 025,Spain,Distributor,45
+CUST-0026,Customer Company 026,Portugal,Manufacturer,90
+CUST-0027,Customer Company 027,Netherlands,Manufacturer,90
+CUST-0028,Customer Company 028,Spain,Manufacturer,30
+CUST-0029,Customer Company 029,Belgium,Manufacturer,30
+CUST-0030,Customer Company 030,Netherlands,Manufacturer,60
+CUST-0031,Customer Company 031,Austria,Distributor,30
+CUST-0032,Customer Company 032,Netherlands,Distributor,45
+CUST-0033,Customer Company 033,Spain,Distributor,45
+CUST-0034,Customer Company 034,Italy,Distributor,90
+CUST-0035,Customer Company 035,Austria,OEM,30
+CUST-0036,Customer Company 036,Belgium,Distributor,45
+CUST-0037,Customer Company 037,Spain,Distributor,45
+CUST-0038,Customer Company 038,Netherlands,Manufacturer,45
+CUST-0039,Customer Company 039,Italy,Distributor,45
+CUST-0040,Customer Company 040,France,Manufacturer,30
+CUST-0041,Customer Company 041,Poland,Manufacturer,90
+CUST-0042,Customer Company 042,Poland,OEM,45
+CUST-0043,Customer Company 043,Portugal,OEM,90
+CUST-0044,Customer Company 044,Italy,Manufacturer,45
+CUST-0045,Customer Company 045,France,Manufacturer,30
+CUST-0046,Customer Company 046,France,OEM,90
+CUST-0047,Customer Company 047,France,OEM,90
+CUST-0048,Customer Company 048,Austria,Distributor,30
+CUST-0049,Customer Company 049,Germany,Distributor,45
+CUST-0050,Customer Company 050,France,Distributor,45
+CUST-0051,Customer Company 051,Poland,Distributor,45
+CUST-0052,Customer Company 052,Austria,Distributor,60
+CUST-0053,Customer Company 053,Czech Republic,Manufacturer,45
+CUST-0054,Customer Company 054,Spain,Distributor,60
+CUST-0055,Customer Company 055,Poland,Manufacturer,30
+CUST-0056,Customer Company 056,Czech Republic,Manufacturer,30
+CUST-0057,Customer Company 057,Czech Republic,Manufacturer,60
+CUST-0058,Customer Company 058,Portugal,Manufacturer,90
+CUST-0059,Customer Company 059,Germany,Distributor,90
+CUST-0060,Customer Company 060,Poland,OEM,90
+CUST-0061,Customer Company 061,Spain,Distributor,60
+CUST-0062,Customer Company 062,Belgium,OEM,30
+CUST-0063,Customer Company 063,Portugal,Manufacturer,90
+CUST-0064,Customer Company 064,Czech Republic,Distributor,60
+CUST-0065,Customer Company 065,France,Distributor,90
+CUST-0066,Customer Company 066,Czech Republic,OEM,30
+CUST-0067,Customer Company 067,Belgium,OEM,60
+CUST-0068,Customer Company 068,Italy,Manufacturer,60
+CUST-0069,Customer Company 069,Spain,Distributor,90
+CUST-0070,Customer Company 070,Czech Republic,Manufacturer,30
+CUST-0071,Customer Company 071,Italy,OEM,90
+CUST-0072,Customer Company 072,Czech Republic,Distributor,30
+CUST-0073,Customer Company 073,Austria,OEM,45
+CUST-0074,Customer Company 074,Austria,Manufacturer,60
+CUST-0075,Customer Company 075,Germany,OEM,30
+CUST-0076,Customer Company 076,Austria,OEM,30
+CUST-0077,Customer Company 077,Netherlands,Distributor,30
+CUST-0078,Customer Company 078,Poland,Distributor,45
+CUST-0079,Customer Company 079,Austria,Distributor,30
+CUST-0080,Customer Company 080,Spain,Distributor,90
+CUST-0081,Customer Company 081,Portugal,OEM,30
+CUST-0082,Customer Company 082,Belgium,OEM,90
+CUST-0083,Customer Company 083,Italy,Distributor,60
+CUST-0084,Customer Company 084,France,OEM,45
+CUST-0085,Customer Company 085,Belgium,Manufacturer,45
+CUST-0086,Customer Company 086,France,Distributor,60
+CUST-0087,Customer Company 087,Germany,Manufacturer,45
+CUST-0088,Customer Company 088,Italy,Distributor,30
+CUST-0089,Customer Company 089,Czech Republic,Manufacturer,60
+CUST-0090,Customer Company 090,Czech Republic,Distributor,30
+CUST-0091,Customer Company 091,Czech Republic,OEM,45
+CUST-0092,Customer Company 092,Spain,OEM,90
+CUST-0093,Customer Company 093,Spain,Distributor,30
+CUST-0094,Customer Company 094,Spain,Distributor,60
+CUST-0095,Customer Company 095,Italy,Distributor,60
+CUST-0096,Customer Company 096,Czech Republic,Distributor,60
+CUST-0097,Customer Company 097,Portugal,Manufacturer,45
+CUST-0098,Customer Company 098,France,OEM,30
+CUST-0099,Customer Company 099,Austria,OEM,90
+CUST-0100,Customer Company 100,Netherlands,Manufacturer,90
+CUST-0101,Customer Company 101,Spain,Distributor,90
+CUST-0102,Customer Company 102,Italy,Manufacturer,45
+CUST-0103,Customer Company 103,Germany,Distributor,30
+CUST-0104,Customer Company 104,Czech Republic,Distributor,60
+CUST-0105,Customer Company 105,Netherlands,Distributor,30
+CUST-0106,Customer Company 106,Portugal,Manufacturer,30
+CUST-0107,Customer Company 107,France,OEM,45
+CUST-0108,Customer Company 108,France,Manufacturer,60
+CUST-0109,Customer Company 109,Czech Republic,Manufacturer,90
+CUST-0110,Customer Company 110,Germany,Manufacturer,30
+CUST-0111,Customer Company 111,Belgium,Manufacturer,45
+CUST-0112,Customer Company 112,Portugal,Manufacturer,60
+CUST-0113,Customer Company 113,Portugal,Distributor,45
+CUST-0114,Customer Company 114,Czech Republic,OEM,60
+CUST-0115,Customer Company 115,Portugal,OEM,45
+CUST-0116,Customer Company 116,Czech Republic,Manufacturer,30
+CUST-0117,Customer Company 117,Spain,Distributor,45
+CUST-0118,Customer Company 118,Portugal,Manufacturer,30
+CUST-0119,Customer Company 119,Netherlands,OEM,60
+CUST-0120,Customer Company 120,Spain,Manufacturer,45
+CUST-0121,Customer Company 121,Austria,Distributor,30
+CUST-0122,Customer Company 122,Czech Republic,Distributor,60
+CUST-0123,Customer Company 123,Italy,Distributor,30
+CUST-0124,Customer Company 124,Poland,Manufacturer,90
+CUST-0125,Customer Company 125,Poland,Distributor,45
+CUST-0126,Customer Company 126,Germany,Manufacturer,60
+CUST-0127,Customer Company 127,Germany,OEM,45
+CUST-0128,Customer Company 128,Spain,Distributor,60
+CUST-0129,Customer Company 129,Czech Republic,Manufacturer,60
+CUST-0130,Customer Company 130,Belgium,OEM,30
+CUST-0131,Customer Company 131,Germany,OEM,60
+CUST-0132,Customer Company 132,Netherlands,Manufacturer,45
+CUST-0133,Customer Company 133,Netherlands,Manufacturer,45
+CUST-0134,Customer Company 134,France,OEM,90
+CUST-0135,Customer Company 135,Czech Republic,Manufacturer,90
+CUST-0136,Customer Company 136,Belgium,Manufacturer,30
+CUST-0137,Customer Company 137,Spain,OEM,45
+CUST-0138,Customer Company 138,Poland,OEM,30
+CUST-0139,Customer Company 139,Italy,Manufacturer,45
+CUST-0140,Customer Company 140,Netherlands,Manufacturer,30
+CUST-0141,Customer Company 141,France,Manufacturer,60
+CUST-0142,Customer Company 142,Belgium,Manufacturer,60
+CUST-0143,Customer Company 143,Netherlands,Manufacturer,90
+CUST-0144,Customer Company 144,Poland,Manufacturer,30
+CUST-0145,Customer Company 145,France,OEM,60
+CUST-0146,Customer Company 146,Germany,Manufacturer,60
+CUST-0147,Customer Company 147,France,OEM,45
+CUST-0148,Customer Company 148,Austria,Distributor,30
+CUST-0149,Customer Company 149,Netherlands,Distributor,30
+CUST-0150,Customer Company 150,Austria,OEM,30
