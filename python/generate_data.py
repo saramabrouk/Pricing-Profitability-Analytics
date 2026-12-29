@@ -430,10 +430,7 @@ for i in range(1, NUM_SALES + 1):
         "Quantity": quantity,
         "List_Price": round(list_price, 2),
         "Unit_Price": round(unit_price, 2),
-        "Discount_Pct": round(
-            (list_price - round(unit_price, 2)) / list_price,
-            4
-        )
+        "Discount_Pct": round(discount_pct, 4)                            
     }
 
     sales.append(sale)
@@ -647,11 +644,7 @@ for i in range(1, NUM_QUOTATION_LINES + 1):
         "Quantity": quantity,
         "List_Price": round(list_price, 2),
         "Quoted_Price": round(quoted_price, 2),
-        "Discount_Pct": round(
-            (list_price - round(quoted_price, 2))
-            / list_price,
-            4
-        ),
+        "Discount_Pct": round(discount_pct, 4),
         "Competitor_Price": round(
             competitor_price, 2
         )
@@ -708,3 +701,196 @@ print(
 
 print("\nSaved to:")
 print(RAW_DATA_DIR / "quotation_lines.csv")
+
+
+# ============================================================
+# 9. DATA QUALITY VALIDATION
+# ============================================================
+
+print("\n" + "=" * 60)
+print("DATA QUALITY VALIDATION")
+print("=" * 60)
+
+# ------------------------------------------------------------
+# 1. Check dataset dimensions
+# ------------------------------------------------------------
+
+datasets = {
+    "Products": products_df,
+    "Customers": customers_df,
+    "Price History": price_history_df,
+    "Cost History": cost_history_df,
+    "Sales": sales_df,
+    "Quotations": quotations_df,
+    "Quotation Lines": quotation_lines_df
+}
+
+print("\nDATASET DIMENSIONS")
+
+for name, df in datasets.items():
+    print(f"{name}: {df.shape}")
+
+
+# ------------------------------------------------------------
+# 2. Check missing values
+# ------------------------------------------------------------
+
+print("\nMISSING VALUES")
+
+for name, df in datasets.items():
+    missing = df.isnull().sum().sum()
+    print(f"{name}: {missing}")
+
+
+# ------------------------------------------------------------
+# 3. Check duplicate primary keys
+# ------------------------------------------------------------
+
+print("\nDUPLICATE PRIMARY KEYS")
+
+primary_keys = {
+    "Products": ("Product_ID", products_df),
+    "Customers": ("Customer_ID", customers_df),
+    "Sales": ("Sale_ID", sales_df),
+    "Quotations": ("Quote_ID", quotations_df),
+    "Quotation Lines": ("Quote_Line_ID", quotation_lines_df)
+}
+
+for name, (column, df) in primary_keys.items():
+    duplicates = df[column].duplicated().sum()
+    print(f"{name}: {duplicates}")
+
+
+# ------------------------------------------------------------
+# 4. Check referential integrity
+# ------------------------------------------------------------
+
+print("\nREFERENTIAL INTEGRITY")
+
+valid_product_ids = set(products_df["Product_ID"])
+valid_customer_ids = set(customers_df["Customer_ID"])
+valid_quote_ids = set(quotations_df["Quote_ID"])
+
+print(
+    "Sales with invalid Product_ID:",
+    (~sales_df["Product_ID"].isin(valid_product_ids)).sum()
+)
+
+print(
+    "Sales with invalid Customer_ID:",
+    (~sales_df["Customer_ID"].isin(valid_customer_ids)).sum()
+)
+
+print(
+    "Quotations with invalid Customer_ID:",
+    (~quotations_df["Customer_ID"].isin(valid_customer_ids)).sum()
+)
+
+print(
+    "Quotation lines with invalid Quote_ID:",
+    (~quotation_lines_df["Quote_ID"].isin(valid_quote_ids)).sum()
+)
+
+print(
+    "Quotation lines with invalid Product_ID:",
+    (~quotation_lines_df["Product_ID"].isin(valid_product_ids)).sum()
+)
+
+
+# ------------------------------------------------------------
+# 5. Check numerical business rules
+# ------------------------------------------------------------
+
+print("\nNUMERICAL VALIDATION")
+
+print(
+    "Sales with non-positive quantities:",
+    (sales_df["Quantity"] <= 0).sum()
+)
+
+print(
+    "Sales with non-positive unit prices:",
+    (sales_df["Unit_Price"] <= 0).sum()
+)
+
+print(
+    "Sales with discounts outside 0-20%:",
+    (
+        (sales_df["Discount_Pct"] < 0)
+        | (sales_df["Discount_Pct"] > 0.20)
+    ).sum()
+)
+
+print(
+    "Quotation lines with non-positive quantities:",
+    (quotation_lines_df["Quantity"] <= 0).sum()
+)
+
+print(
+    "Quotation lines with discounts outside 0-25%:",
+    (
+        (quotation_lines_df["Discount_Pct"] < 0)
+        | (quotation_lines_df["Discount_Pct"] > 0.25)
+    ).sum()
+)
+
+print(
+    "Product costs with non-positive total cost:",
+    (cost_history_df["Total_Unit_Cost"] <= 0).sum()
+)
+
+
+# ------------------------------------------------------------
+# 6. Check quotation dates
+# ------------------------------------------------------------
+
+print("\nQUOTATION DATE VALIDATION")
+
+invalid_expiry_dates = (
+    quotations_df["Expiry_Date"]
+    < quotations_df["Quote_Date"]
+).sum()
+
+invalid_acceptance_dates = (
+    quotations_df["Accepted_Date"].notna()
+    & (
+        (quotations_df["Accepted_Date"]
+         < quotations_df["Quote_Date"])
+        | (quotations_df["Accepted_Date"]
+           > quotations_df["Expiry_Date"])
+    )
+).sum()
+
+print("Invalid expiry dates:", invalid_expiry_dates)
+print("Invalid acceptance dates:", invalid_acceptance_dates)
+
+
+# ------------------------------------------------------------
+# 7. Check quotation status and acceptance date consistency
+# ------------------------------------------------------------
+
+print("\nQUOTATION STATUS VALIDATION")
+
+invalid_status_dates = (
+    (
+        (quotations_df["Status"] == "Accepted")
+        & quotations_df["Accepted_Date"].isna()
+    )
+    |
+    (
+        (quotations_df["Status"] != "Accepted")
+        & quotations_df["Accepted_Date"].notna()
+    )
+).sum()
+
+print(
+    "Status and acceptance date inconsistencies:",
+    invalid_status_dates
+)
+
+
+print("\n" + "=" * 60)
+print("DATA QUALITY VALIDATION COMPLETED")
+print("=" * 60)
+
+
